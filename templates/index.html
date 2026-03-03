@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Premium App{% endblock %}
+
+{% block content %}
+<div class="dashboard-card">
+    <div class="dashboard-header">
+        <h1>Welcome, {{ username }}!</h1>
+        <p>You have successfully logged into your secure dashboard.</p>
+    </div>
+    
+    <div class="dashboard-stats">
+        <div class="stat-item">
+            <span class="stat-label">Status</span>
+            <span class="stat-value active">Active</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Security</span>
+            <span class="stat-value secure">Secure</span>
+        </div>
+    </div>
+    
+    <div class="dashboard-actions">
+        <a href="{{ url_for('logout') }}" class="btn btn-secondary">Logout</a>
+    </div>
+</div>
+{% endblock %}
